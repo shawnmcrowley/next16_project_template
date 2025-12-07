@@ -57,6 +57,7 @@ export default function Home() {
                   <li><a href="/api-docs" style={{ color: '#166534', fontWeight: 'bold' }}>API Documentation (Swagger UI)</a></li>
                   <li><a href="/api/health" style={{ color: '#166534', fontWeight: 'bold' }}>Health Check Endpoint</a></li>
                   <li><a href="/api/users" style={{ color: '#166534', fontWeight: 'bold' }}>Users API Example</a></li>
+                  <li><a href="/generator" style={{ color: '#166534', fontWeight: 'bold' }}>Template Generator</a></li>                  
                 </ul>
               </div>
 
