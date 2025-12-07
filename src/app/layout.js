@@ -1,5 +1,7 @@
- export const metadata = {
-  title: '${projectName}',
+import ServiceWorkerRegistration from '@/app/components/ServiceWorkerRegistration'
+
+export const metadata = {
+  title: 'Next.js App',
   description: 'A Next.js 16 Progressive Web App',
   manifest: '/manifest.json',
   themeColor: '#000000',
@@ -7,7 +9,7 @@
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: '${projectName}'
+    title: 'Next.js App'
   }
 }
 
@@ -20,17 +22,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
-        <script dangerouslySetInnerHTML={{
-          __html: \`
-            if ('serviceWorker' in navigator) {
-              window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js')
-                  .then(reg => console.log('SW registered:', reg))
-                  .catch(err => console.log('SW registration failed:', err));
-              });
-            }
-          \`
-        }} />
+        <ServiceWorkerRegistration />
       </body>
     </html>
   )

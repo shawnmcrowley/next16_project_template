@@ -5,7 +5,7 @@ export async function GET() {
   const spec = {
     openapi: '3.0.0',
     info: {
-      title: '${projectName} API',
+      title: 'Next.js App API',
       description: 'API documentation generated automatically from Next.js routes',
       version: '1.0.0'
     },
